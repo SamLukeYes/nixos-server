@@ -14,7 +14,10 @@
 
   documentation.nixos.enable = false;
 
-  environment.defaultPackages = [];
+  environment = {
+    defaultPackages = [];
+    memoryAllocator.provider = "graphene-hardened-light";
+  };
 
   nixpkgs.hostPlatform = system;
 
