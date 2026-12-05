@@ -19,7 +19,7 @@
   nixpkgs.hostPlatform = system;
 
   system = {
-    stateVersion = "26.05";
+    stateVersion = "26.11";
     tools.nixos-option.enable = false;  # introduces cppnix dependency
   };
 
